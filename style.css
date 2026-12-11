@@ -60,9 +60,10 @@ nav {
   min-height: 600px;
 }
 
-.upload-section h2 {
-  margin-bottom: 0;
-  color: #333;
+.upload-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .upload-button {
@@ -218,9 +219,12 @@ nav {
   color: #333333;
 }
 .preview-container {
+    width: 90%;
     display: flex;
+    justify-content: center;
     flex-wrap: wrap;
     gap: 15px;
+    margin-top: 25px;
 }
 
 .file-card {
